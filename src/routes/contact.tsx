@@ -77,9 +77,7 @@ function Contact() {
 
             <Reveal delay={160}>
               <p className="lead mt-4">
-                Whether you're looking to improve fitness, manage weight, build
-                healthier habits or create a healthier lifestyle for your family,
-                we'd love to understand your goals and see how DUOFIT can help.
+                Whether you're looking to improve fitness, manage weight, build healthier habits or create a healthier lifestyle for your family,we'd love to understand your goals and see how DUOFIT can help.
               </p>
             </Reveal>
           </div>
