@@ -61,6 +61,20 @@ const visionItems = [
 
 function About() {
   return (
+    <SiteLayout>
+      {/* HERO */}
+      <section className="container-editorial section-hero">
+        <div className="grid grid-cols-1 gap-6 lg:gap-8 items-stretch">
+          <Reveal delay={80}>
+            <div className="flex flex-col justify-center py-5 md:py-10">
+              <h1 className="mt-4">
+                <span className="block">Health,Designed to Last</span>
+                </h1>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+      
     {/* FOUNDERS */}
       <section className="container-editorial section-y">
         <Reveal delay={80}>
