@@ -184,7 +184,7 @@ function Programs() {
           </Reveal>
 
           <Reveal delay={220}>
-            <p className="lead mt-6">
+            <p className="lead mt-6 max-w-none w-full">
               Whether you're improving your own health, creating healthier routines for your family or supporting your athletic performance, every DUOFIT program is built around practical nutrition, sustainable movement and lasting habits that fit real life.
             </p>
           </Reveal>
