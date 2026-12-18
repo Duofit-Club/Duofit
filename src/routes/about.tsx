@@ -68,9 +68,8 @@ function About() {
           <Reveal delay={80}>
             <div className="flex flex-col justify-center py-5 md:py-10">
               <h1 className="mt-4">
-                <span className="block">Health,</span>
-                <span className="block">Designed to Last.</span>
-              </h1>
+                <span className="block">Health,Designed to Last</span>
+                </h1>
             </div>
           </Reveal>
         </div>
