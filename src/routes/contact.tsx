@@ -69,9 +69,7 @@ function Contact() {
 
             <Reveal delay={80}>
               <h1 className="mt-2">
-                Your Health
-                <br />
-                Goals.
+                Your Health Goals.
               </h1>
             </Reveal>
 
