@@ -75,6 +75,55 @@ function About() {
         </div>
       </section>
 
+      {/* FOUNDERS */}
+      <section className="container-editorial section-y">
+        <Reveal delay={80}>
+          <div className="rounded-[2rem] bg-muted/60 border border-border/50 p-6 md:p-8 lg:p-10">
+            <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-3 mb-7 md:mb-8">
+              <div>
+                <h2 className="mt-1">The People Behind DUOFIT</h2>
+              </div>
+            </div>
+
+            <div className="grid md:grid-cols-[1.05fr_0.95fr] gap-7 md:gap-10 lg:gap-14 items-center">
+              {/* Founder photo */}
+              <div className="overflow-hidden rounded-2xl aspect-[4/3] bg-muted">
+                <img
+                  src={founderAfter}
+                  alt="Nitesh and Nikitha, DUOFIT founders"
+                  className="h-full w-full object-cover object-top"
+                />
+              </div>
+
+              {/* Founder text */}
+              <div className="space-y-5 text-sm md:text-base text-muted-foreground leading-relaxed">
+                <p>
+                  DUOFIT was founded by{" "}
+                  <span className="font-bold text-foreground">
+                    Nitesh and Nikitha
+                  </span>{" "}
+                  with a shared belief that health should become easier to
+                  sustain, not harder to achieve.
+                </p>
+
+                <p>
+                  Rather than creating another coaching business, they wanted
+                  to build a company where practical nutrition, sustainable
+                  movement and healthier routines help people improve their
+                  lives for years, not just weeks.
+                </p>
+
+                <p className="font-bold text-foreground">
+                  Their vision extends beyond coaching. It's about creating a
+                  community where better health becomes a natural part of
+                  everyday life.
+                </p>
+              </div>
+            </div>
+          </div>
+        </Reveal>
+      </section>
+
       {/* THREE CORE SECTIONS */}
       <section className="container-editorial section-y">
         <div className="grid md:grid-cols-3 gap-5 md:gap-6">
@@ -169,56 +218,7 @@ function About() {
           </Reveal>
         </div>
       </section>
-
-      {/* FOUNDERS */}
-      <section className="container-editorial section-y">
-        <Reveal delay={80}>
-          <div className="rounded-[2rem] bg-muted/60 border border-border/50 p-6 md:p-8 lg:p-10">
-            <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-3 mb-7 md:mb-8">
-              <div>
-                <h2 className="mt-1">The People Behind DUOFIT</h2>
-              </div>
-            </div>
-
-            <div className="grid md:grid-cols-[1.05fr_0.95fr] gap-7 md:gap-10 lg:gap-14 items-center">
-              {/* Founder photo */}
-              <div className="overflow-hidden rounded-2xl aspect-[4/3] bg-muted">
-                <img
-                  src={founderAfter}
-                  alt="Nitesh and Nikitha, DUOFIT founders"
-                  className="h-full w-full object-cover object-top"
-                />
-              </div>
-
-              {/* Founder text */}
-              <div className="space-y-5 text-sm md:text-base text-muted-foreground leading-relaxed">
-                <p>
-                  DUOFIT was founded by{" "}
-                  <span className="font-bold text-foreground">
-                    Nitesh and Nikitha
-                  </span>{" "}
-                  with a shared belief that health should become easier to
-                  sustain, not harder to achieve.
-                </p>
-
-                <p>
-                  Rather than creating another coaching business, they wanted
-                  to build a company where practical nutrition, sustainable
-                  movement and healthier routines help people improve their
-                  lives for years, not just weeks.
-                </p>
-
-                <p className="font-bold text-foreground">
-                  Their vision extends beyond coaching. It's about creating a
-                  community where better health becomes a natural part of
-                  everyday life.
-                </p>
-              </div>
-            </div>
-          </div>
-        </Reveal>
-      </section>
-
+      
       {/* CLOSING CTA */}
       <section className="container-editorial section-y">
         <Reveal>
